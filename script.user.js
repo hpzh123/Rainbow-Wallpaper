@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rainbow Wallpaper
 // @namespace    https://github.com/hpzh123/Rainbow-Wallpaper
-// @version      1.51.1
+// @version      1.51.2
 // @icon         https://gp3e.saobby.com/i/Vx9Ll6pyWHy8DN3j.jpeg
 // @description  Make with Hy4-flash, Optimized for Hydro
 // @author       hpzh123
@@ -14,6 +14,7 @@
 // @exclude      *://github.com/*
 // @exclude      *://fontawesome.com/*
 // @exclude      *://*.crazygames.com/*
+// @exclude      *://photopea.com/*
 // @grant        none
 // ==/UserScript==
 
