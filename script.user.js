@@ -14,7 +14,7 @@
 // @exclude      *://github.com/*
 // @exclude      *://fontawesome.com/*
 // @exclude      *://*.crazygames.com/*
-// @exclude      *://photopea.com/*
+// @exclude      *://www.photopea.com/*
 // @grant        none
 // ==/UserScript==
 
